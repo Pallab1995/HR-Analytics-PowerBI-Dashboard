@@ -8,7 +8,8 @@ The dashboard helps HR stakeholders explore workforce trends and understand attr
 
 ## Dashboard Preview
 
-![HR Analytics Dashboard](Screenshots/HR_Dashboard_Overview.png)
+![Uploading image.png…]()
+
 
 ## Key Performance Indicators
 
